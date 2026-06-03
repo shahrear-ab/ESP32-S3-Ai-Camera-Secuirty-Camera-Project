@@ -6,7 +6,6 @@ This repository contains the DFRobot ESP32-S3 AI Camera security build plus a co
 
 - [openAISecurityCamProject_ESP32S3AiCamera](openAISecurityCamProject_ESP32S3AiCamera)
 - [openAIImageQA_telegramESP32S3AiCamera](openAIImageQA_telegramESP32S3AiCamera)
-- [ambient_light_sensor_data](ambient_light_sensor_data) - supporting sensor sketch
 
 ## Overview
 
@@ -18,7 +17,6 @@ The companion project adds the voice-driven Telegram/OpenAI image Q&A workflow t
 
 - `openAISecurityCamProject_ESP32S3AiCamera/` - main security camera project.
 - `openAIImageQA_telegramESP32S3AiCamera/` - Telegram and OpenAI image Q&A companion.
-- `ambient_light_sensor_data/` - standalone ambient light example.
 
 ## Setup
 
